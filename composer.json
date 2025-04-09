@@ -5,7 +5,7 @@
     "license": "proprietary",
     "require": {
         "google/apiclient": "^2.14.0",
-        "php": ">=8.0",
+        "php": ">=8.2",
         "spryker/kernel": "^3.70.0"
     },
     "require-dev": {
